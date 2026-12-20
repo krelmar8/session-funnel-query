@@ -1,0 +1,7 @@
+# krelmar8/session-funnel-query
+*.log
+.pytest_cache/
+.idea/
+.env.local
+*.db
+*.sqlite
