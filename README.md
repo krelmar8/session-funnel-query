@@ -1,0 +1,1 @@
+SQLite query for the share of sessions reaching each funnel step. Provide an `events(session_id, event_name)` table before running.
